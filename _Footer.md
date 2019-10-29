@@ -1,1 +1,1 @@
-[LICENSE](https://github.com/Hercules0402/native-app/blob/master/LICENSE)
+[LICENSE MIT](https://github.com/Hercules0402/native-app/blob/master/LICENSE)
